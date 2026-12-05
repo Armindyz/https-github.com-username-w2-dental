@@ -81,15 +81,14 @@ export default function Hero() {
               />
             </div>
             <p className="mb-6 inline-flex rounded-lg border border-w2-gray-200 bg-white/80 px-4 py-2 text-sm font-semibold text-w2-gray-700 backdrop-blur">
-              W2 Dental Clinic กำลังเตรียมเปิดให้บริการเร็ว ๆ นี้
+              W2 Dental Clinic เปิดบริการแล้ว
             </p>
             <h1 className="max-w-2xl text-4xl font-bold leading-[1.15] text-[#374151] [text-shadow:0_2px_12px_rgba(255,255,255,0.6)] sm:text-5xl lg:text-6xl">
-              <span className="block">เตรียมให้บริการ</span>
-              <span className="block">เร็วๆนี้</span>
+              <span className="block">เปิดบริการแล้ว</span>
             </h1>
             <div className="gold-title-underline mt-5" />
             <p className="mt-6 max-w-2xl text-base leading-8 text-w2-gray-700 sm:text-lg">
-              เตรียมพบกับคลินิกทันตกรรมบรรยากาศอบอุ่น พื้นที่สะอาด เครื่องมือมาตรฐาน และทีมงานที่พร้อมดูแลรอยยิ้มของคุณอย่างใส่ใจ
+              ยินดีต้อนรับสู่คลินิกทันตกรรมบรรยากาศอบอุ่น พื้นที่สะอาด เครื่องมือมาตรฐาน และทีมงานที่พร้อมดูแลรอยยิ้มของคุณอย่างใส่ใจ
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -98,7 +97,7 @@ export default function Hero() {
                 className="champagne-cta inline-flex items-center justify-center gap-2 rounded-lg px-7 py-4 text-base font-bold transition hover:-translate-y-0.5"
               >
                 <CalendarCheck size={20} />
-                นัดหมายล่วงหน้า
+                นัดหมายเลย
               </button>
               <button
                 onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}

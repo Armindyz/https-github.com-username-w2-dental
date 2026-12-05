@@ -1,6 +1,7 @@
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import Services from '@/components/Services';
+import ScalingReview from '@/components/ScalingReview';
 import Gallery from '@/components/Gallery';
 import WhyUs from '@/components/WhyUs';
 import Doctors from '@/components/Doctors';
@@ -17,6 +18,7 @@ export default function Home() {
       <main>
         <Hero />
         <Services />
+        <ScalingReview />
         <Packages />
         <Gallery />
         <WhyUs />
