@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import CleanPackages from "./CleanPackages";
 import { ArrowUpRight, Check, ChevronLeft, ChevronRight, Clock3, X } from "lucide-react";
 
 const sharedItems = ["ฟรีตรวจฟัน สแกนฟัน 3D และ X-ray 2 ฟิล์ม", "ฟรีติดเครื่องมือหลุด 3 ตัว และรีเทนเนอร์"];
@@ -93,9 +94,11 @@ export default function Packages() {
   return (
     <section id="packages" aria-labelledby="promotions-heading" className="package-section scroll-mt-24 px-4 py-16 sm:px-6 lg:px-8">
       <div className="package-panel mx-auto max-w-7xl rounded-3xl bg-white p-5 sm:p-8 lg:p-10">
+        <h2 id="promotions-heading" className="mb-8 text-2xl font-bold text-w2-gray-900 sm:text-3xl">แพ็กเกจและโปรโมชั่น</h2>
+        <CleanPackages />
         <div className="mb-7 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h2 id="promotions-heading" className="text-2xl font-bold text-w2-gray-900 sm:text-3xl">แพ็กเกจและโปรโมชั่น</h2>
+            <h3 className="text-xl font-bold text-w2-gray-900 sm:text-2xl">แพ็กเกจจัดฟัน</h3>
             <p className="mt-2 text-sm text-w2-gray-500">โปรโมชั่นจัดฟัน W2 Dental Clinic</p>
           </div>
           <div className="flex items-center gap-4 text-sm text-[#8a6828]">
