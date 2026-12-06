@@ -44,7 +44,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="silver-surface relative min-h-[92vh] overflow-hidden">
+    <section id="home" className="silver-surface relative overflow-hidden">
       {slides.map((slide, index) => (
         <div
           key={slide.src}
@@ -56,7 +56,7 @@ export default function Hero() {
             src={slide.src}
             alt={slide.alt}
             fill
-            priority={index === 0}
+            preload={index === 0}
             className="object-cover"
             sizes="100vw"
           />
@@ -65,11 +65,11 @@ export default function Hero() {
 
       <div className="absolute inset-0 hero-vignette" />
 
-      <div className="relative z-10 mx-auto flex min-h-[92vh] max-w-7xl items-center px-5 pb-14 pt-28 lg:px-8">
-        <div className="grid w-full gap-10 lg:grid-cols-[1fr_0.72fr] lg:items-center">
-          <div className="max-w-3xl">
+      <div className="hero-content relative z-10 mx-auto flex max-w-6xl items-center px-6 pb-24 pt-28 sm:px-10 lg:px-12 lg:pt-32">
+        <div className="grid w-full gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] md:items-center lg:gap-20">
+          <div className="min-w-0 max-w-xl">
             <div
-              className="hero-logo-panel mb-6 w-full max-w-md overflow-hidden rounded-2xl backdrop-blur-sm"
+              className="hero-logo-panel mb-7 w-full max-w-[320px] overflow-hidden rounded-2xl backdrop-blur-sm lg:mb-8 lg:max-w-[360px]"
             >
               <Image
                 src="/brand/w2-logo-horizontal.png"
@@ -77,17 +77,19 @@ export default function Hero() {
                 width={760}
                 height={245}
                 className="hero-logo-image h-auto w-full object-contain"
-                priority
+                sizes="(min-width: 1024px) 360px, 320px"
+                preload
               />
             </div>
-            <p className="mb-6 inline-flex rounded-lg border border-w2-gray-200 bg-white/80 px-4 py-2 text-sm font-semibold text-w2-gray-700 backdrop-blur">
-              W2 Dental Clinic เปิดบริการแล้ว
+            <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-w2-gold/25 bg-white/80 px-3.5 py-2 text-xs font-semibold text-w2-gray-700 backdrop-blur sm:text-sm">
+              <span className="h-1.5 w-1.5 rounded-full bg-w2-gold" aria-hidden="true" />
+              W2 Dental Clinic ยินดีต้อนรับ
             </p>
-            <h1 className="max-w-2xl text-4xl font-bold leading-[1.15] text-[#374151] [text-shadow:0_2px_12px_rgba(255,255,255,0.6)] sm:text-5xl lg:text-6xl">
+            <h1 className="text-[clamp(2.25rem,4vw,3.5rem)] font-bold leading-[1.3] text-[#374151] [text-shadow:0_2px_12px_rgba(255,255,255,0.6)]">
               <span className="block">เปิดบริการแล้ว</span>
             </h1>
             <div className="gold-title-underline mt-5" />
-            <p className="mt-6 max-w-2xl text-base leading-8 text-w2-gray-700 sm:text-lg">
+            <p className="mt-5 max-w-[30rem] text-base leading-8 text-w2-gray-700 lg:text-lg">
               ยินดีต้อนรับสู่คลินิกทันตกรรมบรรยากาศอบอุ่น พื้นที่สะอาด เครื่องมือมาตรฐาน และทีมงานที่พร้อมดูแลรอยยิ้มของคุณอย่างใส่ใจ
             </p>
 
@@ -100,7 +102,7 @@ export default function Hero() {
                 นัดหมายเลย
               </button>
               <button
-                onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}
+                onClick={() => document.getElementById("gallery")?.scrollIntoView({ behavior: "smooth" })}
                 className="rounded-lg border border-w2-gray-200 bg-white/75 px-7 py-4 text-base font-bold text-w2-gray-700 backdrop-blur transition hover:border-w2-gray-300 hover:bg-white"
               >
                 ดูบรรยากาศคลินิก
@@ -112,32 +114,34 @@ export default function Hero() {
         </div>
       </div>
 
+      <div className="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 items-center gap-5">
       <button
         onClick={prev}
-        className="absolute left-4 top-1/2 z-20 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-lg border border-w2-gray-200 bg-white/75 text-w2-gray-700 backdrop-blur transition hover:bg-white sm:left-8"
+        className="grid h-10 w-10 place-items-center rounded-full border border-w2-gray-200 bg-white/75 text-w2-gray-700 backdrop-blur transition hover:bg-white"
         aria-label="รูปก่อนหน้า"
       >
         <ChevronLeft size={20} />
       </button>
-      <button
-        onClick={next}
-        className="absolute right-4 top-1/2 z-20 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-lg border border-w2-gray-200 bg-white/75 text-w2-gray-700 backdrop-blur transition hover:bg-white sm:right-8"
-        aria-label="รูปถัดไป"
-      >
-        <ChevronRight size={20} />
-      </button>
-
-      <div className="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 gap-2">
+      <div className="flex items-center gap-1">
         {slides.map((slide, index) => (
           <button
             key={slide.src}
             onClick={() => goTo(index)}
-            className={`h-1 rounded-full transition-all ${
-              index === current ? "w-10 bg-w2-gray-700" : "w-4 bg-white/70"
-            }`}
+            className="group grid h-10 w-8 place-items-center"
             aria-label={`ไปยังรูปที่ ${index + 1}`}
-          />
+            aria-current={index === current ? "true" : undefined}
+          >
+            <span className={`h-1 rounded-full transition-all ${index === current ? "w-8 bg-w2-gray-700" : "w-3 bg-w2-gray-400/50 group-hover:bg-w2-gray-700"}`} />
+          </button>
         ))}
+      </div>
+      <button
+        onClick={next}
+        className="grid h-10 w-10 place-items-center rounded-full border border-w2-gray-200 bg-white/75 text-w2-gray-700 backdrop-blur transition hover:bg-white"
+        aria-label="รูปถัดไป"
+      >
+        <ChevronRight size={20} />
+      </button>
       </div>
     </section>
   );

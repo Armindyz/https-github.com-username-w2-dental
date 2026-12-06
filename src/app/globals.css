@@ -97,6 +97,21 @@ button, input, select, textarea {
   filter: none;
 }
 
+.hero-content {
+  min-height: min(860px, 100svh);
+}
+
+.hero-video-card {
+  max-width: 300px;
+}
+
+@media (min-width: 768px) {
+  .hero-video-card {
+    /* Keep portrait media proportional on shorter laptop screens. */
+    max-width: clamp(240px, 34svh, 320px);
+  }
+}
+
 .hero-logo-panel {
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.86) 0%, rgba(236, 240, 244, 0.72) 52%, rgba(249, 251, 252, 0.8) 100%);
