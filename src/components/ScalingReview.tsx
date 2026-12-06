@@ -7,20 +7,20 @@ export default function ScalingReview() {
         <div aria-hidden="true" className="pointer-events-none absolute -right-32 top-12 -z-10 h-[480px] w-[480px] rounded-full border border-w2-gold/15 bg-[radial-gradient(circle,rgba(212,168,67,0.12),transparent_70%)]" />
         <div className="grid items-center gap-10 md:grid-cols-[minmax(0,1fr)_280px] md:gap-12 lg:gap-16">
         <div className="min-w-0">
-          <p className="mb-5 text-[10px] font-semibold tracking-[0.24em] text-w2-gray-400 sm:text-xs">W2 DENTAL · PATIENT STORIES</p>
-          <p className="inline-flex items-center gap-2 rounded-full border border-w2-gold/25 bg-[#fbf7ed] px-3.5 py-2 text-xs font-semibold text-[#92702c]">
+          <p className="mb-5 text-[10px] font-semibold tracking-[0.24em] text-[#677973] sm:text-xs">W2 DENTAL · PATIENT STORIES</p>
+          <p className="inline-flex items-center gap-2 rounded-full border border-w2-gold/25 bg-[#fbf7ed] px-3.5 py-2 text-xs font-semibold text-[#80612e]">
             <span className="h-1.5 w-1.5 rounded-full bg-w2-gold" aria-hidden="true" />
             รีวิวจากคนไข้
           </p>
-          <h2 id="scaling-review-heading" className="mt-5 text-[clamp(2rem,3.2vw,2.875rem)] font-bold leading-[1.4] text-w2-gray-900">
-            รีวิวขูดหินปูน<span className="block text-[#a17c32]">จากคนไข้ของเรา</span>
+          <h2 id="scaling-review-heading" className="mt-5 text-[clamp(2rem,3.2vw,2.875rem)] font-bold leading-[1.4] text-[#304b47]">
+            รีวิวขูดหินปูน<span className="block text-[#94703d]">จากคนไข้ของเรา</span>
           </h2>
           <div className="gold-title-underline mt-5" />
-          <p className="mt-5 max-w-[25rem] text-base leading-8 text-w2-gray-500">
-            ทำ Airflow ครั้งแรก รู้สึกอย่างไร?<br />
-            ฟังประสบการณ์ดูแลรอยยิ้มจากคนไข้<br className="hidden lg:block" />ที่ W2 Dental Clinic ผ่านคลิปนี้
+          <p className="mt-5 max-w-[25rem] text-base leading-8 text-[#606965]">
+            <span className="font-semibold text-[#435f57]">ทำ Airflow ครั้งแรก รู้สึกอย่างไร?</span><br />
+            ฟังประสบการณ์ดูแลรอยยิ้มจากคนไข้<br className="hidden lg:block" />ที่ <span className="font-semibold text-[#80612e]">W2 Dental Clinic</span> ผ่านคลิปนี้
           </p>
-          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-w2-gray-200/70 pt-5 text-xs text-w2-gray-500">
+          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-w2-gray-200/70 pt-5 text-xs text-[#67726c]">
             <span className="inline-flex items-center gap-1.5"><Play size={14} className="text-w2-gold-dark" aria-hidden="true" /> ประสบการณ์จากคนไข้</span>
             <span className="inline-flex items-center gap-1.5"><Clock3 size={14} className="text-w2-gold-dark" aria-hidden="true" /> 51 วินาที</span>
           </div>
@@ -45,8 +45,8 @@ export default function ScalingReview() {
             เบราว์เซอร์ของคุณไม่รองรับวิดีโอ <a href="/videos/w2-scaling-review-1129.mp4">เปิดคลิปรีวิวขูดหินปูน</a>
           </video>
           <figcaption className="flex items-center justify-between gap-2 px-2 pb-1.5 pt-3">
-            <span className="text-[10px] font-semibold tracking-[0.12em] text-w2-gray-700">W2 REAL STORIES</span>
-            <span className="rounded-full bg-[#f8f4ea] px-2.5 py-1 text-[10px] text-[#92702c]">กดเล่นเพื่อรับชม</span>
+            <span className="text-[10px] font-semibold tracking-[0.12em] text-[#435f57]">W2 REAL STORIES</span>
+            <span className="rounded-full bg-[#f8f4ea] px-2.5 py-1 text-[10px] text-[#80612e]">กดเล่นเพื่อรับชม</span>
           </figcaption>
         </figure>
         </div>
