@@ -218,6 +218,27 @@ button, input, select, textarea {
   transform: translateY(-1px);
 }
 
+/* Light silver booking buttons for the cleaning package cards. */
+.champagne-cta-soft {
+  background: #eef0f2;
+  border: 1px solid #d9dde2;
+  color: #4b535d;
+  box-shadow: 0 2px 5px rgba(35, 39, 45, 0.04);
+  text-shadow: none;
+}
+
+.champagne-cta-soft:hover {
+  background: #e3e7eb;
+  border-color: #c5cbd2;
+  color: #374151;
+  box-shadow: 0 3px 8px rgba(35, 39, 45, 0.07);
+}
+
+.champagne-cta-soft:focus-visible {
+  outline: 2px solid #626973;
+  outline-offset: 3px;
+}
+
 .gold-title-underline {
   width: 72px;
   height: 3px;

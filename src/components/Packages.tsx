@@ -113,7 +113,7 @@ export default function Packages() {
                 <h3 className="min-h-14 text-base font-semibold leading-7 text-w2-gray-900">{promo.name}</h3>
                 <p className="mt-3 font-bold text-[#8a6828]"><span className="text-xl">{promo.price}</span> <span className="text-base">{promo.unit}</span></p>
                 <p className="mt-2 flex items-center gap-2 text-xs leading-5 text-w2-gray-700"><Clock3 size={15} aria-hidden="true" className="shrink-0 text-w2-gray-500" />{promo.image === "opening-offer.png" ? "สิ้นสุด 31 ธ.ค. 2569" : "สำหรับ 100 ท่านแรกเท่านั้น"}</p>
-                <button type="button" onClick={() => setSelected(promo)} aria-label={`รายละเอียด ${promo.name}`} className="mt-5 w-full rounded-full border border-w2-gray-200 px-4 py-2 text-sm font-semibold text-w2-gray-700 transition hover:border-w2-gold hover:bg-[#f1ece1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-w2-gold-dark">รายละเอียด</button>
+                <a href="#register" aria-label={`นัดหมายแพ็กเกจ ${promo.name}`} className="champagne-cta champagne-cta-soft mt-5 flex min-h-12 w-full items-center justify-between gap-3 rounded-xl px-5 py-3 text-sm font-semibold"><span>นัดหมายแพ็กเกจนี้</span><ArrowUpRight size={17} strokeWidth={1.5} aria-hidden="true" /></a>
               </div>
             </article>
           ))}

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { X } from "lucide-react";
+import { ArrowUpRight, X } from "lucide-react";
 
 const packages = [
   { name: "Classic Clean", image: "classic-clean.png", price: "999", description: "ขูดหินปูน + เคลือบฟลูออไรด์" },
@@ -41,7 +41,7 @@ export default function CleanPackages() {
               <h4 className="text-lg font-bold text-w2-gray-900">{pack.name}</h4>
               <p className="mt-2 text-sm leading-6 text-w2-gray-700">{pack.description}</p>
               <p className="mb-5 mt-4 text-2xl font-bold text-[#8a6828]">{pack.price} <span className="text-base font-medium">บาท</span></p>
-              <a href="#register" aria-label={`นัดหมายแพ็กเกจ ${pack.name}`} className="champagne-cta mt-auto rounded-full px-4 py-3 text-center text-sm font-bold">นัดหมายแพ็กเกจนี้</a>
+              <a href="#register" aria-label={`นัดหมายแพ็กเกจ ${pack.name}`} className="champagne-cta champagne-cta-soft mt-auto flex min-h-12 items-center justify-between gap-3 rounded-xl px-5 py-3 text-sm font-semibold"><span>นัดหมายแพ็กเกจนี้</span><ArrowUpRight size={17} strokeWidth={1.5} aria-hidden="true" /></a>
             </div>
           </article>
         ))}
@@ -55,7 +55,7 @@ export default function CleanPackages() {
           <div className="p-4">
             <Image src={`/promotions/${selected.image}`} alt={`${selected.name} ${selected.description} ราคา ${selected.price} บาท`} width={1254} height={1254} sizes="(max-width: 850px) 90vw, 768px" className="h-auto w-full rounded-lg" />
             <a href={`/promotions/${selected.image}`} target="_blank" rel="noopener noreferrer" className="block p-3 text-center text-sm text-[#8a6828] underline underline-offset-4">เปิดภาพต้นฉบับเพื่อซูมอ่าน (แท็บใหม่)</a>
-            <a href="#register" onClick={() => dialogRef.current?.close()} className="champagne-cta mt-2 block rounded-full px-5 py-3 text-center font-bold">นัดหมายแพ็กเกจนี้</a>
+            <a href="#register" onClick={() => dialogRef.current?.close()} className="champagne-cta champagne-cta-soft mt-2 flex min-h-12 items-center justify-between gap-3 rounded-xl px-5 py-3 font-semibold"><span>นัดหมายแพ็กเกจนี้</span><ArrowUpRight size={17} strokeWidth={1.5} aria-hidden="true" /></a>
           </div>
         </>}
       </dialog>
