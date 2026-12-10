@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 import { useInView } from "framer-motion";
-import { X, ZoomIn } from "lucide-react";
+import { ArrowUpRight, Clock3, X, ZoomIn } from "lucide-react";
 
 const photos = [
   { src: "/clinic/reception1.jpg", alt: "ห้องต้อนรับ Smile Better", span: "lg:col-span-2" },
@@ -38,6 +38,23 @@ export default function Gallery() {
                 แกลเลอรี่บรรยากาศคลินิก
               </h2>
             </div>
+          </div>
+
+          <div className="mb-10 grid items-center gap-8 rounded-[2rem] border border-w2-gray-200 bg-[linear-gradient(135deg,#f8f9fa,#eef1f4)] p-6 sm:p-10 md:grid-cols-[minmax(0,1fr)_280px] lg:gap-16 lg:px-16">
+            <div className="max-w-lg">
+              <p className="text-xs font-semibold tracking-[0.2em] text-w2-gray-500">W2 DENTAL · CLINIC TOUR</p>
+              <h3 id="clinic-tour-heading" className="mt-4 text-3xl font-bold leading-snug text-w2-gray-900 sm:text-4xl">พาชมคลินิก<span className="block text-w2-gray-500">ก่อนมาพบกัน</span></h3>
+              <p className="mt-5 text-base leading-8 text-w2-gray-700">ชมบรรยากาศพื้นที่ต้อนรับ ห้องทำฟัน และอุปกรณ์ภายใน W2 Dental Clinic ให้คุณรู้จักเรามากขึ้นก่อนเข้ารับบริการ</p>
+              <p className="mt-5 flex items-center gap-2 text-sm text-w2-gray-500"><Clock3 size={16} aria-hidden="true" />ประมาณ 50 วินาที · กดเล่นเพื่อรับชม</p>
+              <a href="#register" className="champagne-cta champagne-cta-soft mt-7 inline-flex min-h-12 items-center justify-between gap-6 rounded-xl px-5 py-3 text-sm font-semibold">นัดหมายเข้ารับบริการ<ArrowUpRight size={17} aria-hidden="true" /></a>
+            </div>
+            <figure className="mx-auto w-full max-w-[280px] rounded-3xl border border-white bg-white p-2 shadow-lg shadow-w2-gray-700/10">
+              <video controls playsInline preload="none" width={720} height={1280} poster="/videos/w2-clinic-tour-poster.jpg" aria-labelledby="clinic-tour-heading" className="block aspect-[9/16] w-full rounded-2xl bg-w2-gray-900 object-contain">
+                <source src="/videos/w2-clinic-tour.mp4" type="video/mp4" />
+                เบราว์เซอร์ของคุณไม่รองรับวิดีโอ <a href="/videos/w2-clinic-tour.mp4">เปิดวิดีโอพาชมคลินิก</a>
+              </video>
+              <figcaption className="px-3 py-3 text-center text-xs font-semibold tracking-wider text-w2-gray-500">W2 DENTAL CLINIC</figcaption>
+            </figure>
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
